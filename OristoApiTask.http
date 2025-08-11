@@ -1,0 +1,6 @@
+@OristoApiTask_HostAddress = http://localhost:5085
+
+GET {{OristoApiTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
